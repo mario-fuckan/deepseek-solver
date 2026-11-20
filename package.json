@@ -1,0 +1,31 @@
+{
+    "name": "solver",
+    "version": "1.0.0",
+    "description": "",
+    "keywords": [],
+    "license": "ISC",
+    "author": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "format": "oxfmt",
+        "lint": "oxlint"
+    },
+    "dependencies": {
+        "dotenv": "^18.0.8"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.5",
+        "oxfmt": "^0.73.0",
+        "oxlint": "^1.88.0"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.11.2",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.11.2"
+}
